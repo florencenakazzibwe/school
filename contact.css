@@ -1,0 +1,14 @@
+body{
+    background: linear-gradient(to top, rgba(0,0,0,0.7)20%,rgba(0,0,0,0.7)20%),url(5.jpg);
+    background-repeat: none;
+    background-size: cover;
+    height: 109vh;
+    color: #ffffff;
+    text-align: center;
+    font-size: 32px;
+}
+
+a{
+    color: white;
+    font-size: 40px;
+}
